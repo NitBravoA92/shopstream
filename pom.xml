@@ -16,6 +16,9 @@
     <modules>
         <module>shopstream-events</module>
         <module>order-service</module>
+        <module>inventory-service</module>
+        <module>payment-service</module>
+        <module>notification-service</module>
     </modules>
     <properties>
         <java.version>25</java.version>
