@@ -1,0 +1,113 @@
+:root {
+  color: #1d2430;
+  background: #f4f7fb;
+  font-family: "Segoe UI", Candara, sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+.shell {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+.eyebrow {
+  margin: 0;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-size: 12px;
+  color: #2457c5;
+}
+
+h1, h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500;
+}
+
+h1 {
+  margin: 4px 0;
+  font-size: 42px;
+}
+
+.lede {
+  max-width: 46rem;
+  color: #3d4654;
+}
+
+.card {
+  background: white;
+  border: 1px solid #d5deea;
+  border-radius: 18px;
+  padding: 16px;
+  margin-top: 16px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 8px 0;
+  font-size: 13px;
+}
+
+input, select, button {
+  font: inherit;
+}
+
+input, select {
+  border: 1px solid #c5d0e0;
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+
+button {
+  border: 0;
+  border-radius: 999px;
+  padding: 8px 14px;
+  background: #2457c5;
+  color: white;
+  cursor: pointer;
+}
+
+.notice {
+  background: #1d2430;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 10px;
+}
+
+.steps {
+  display: flex;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+.steps li {
+  border: 1px solid #c5d0e0;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+.steps li.done {
+  background: #2457c5;
+  color: white;
+  border-color: #2457c5;
+}
+
+.steps li.cancelled {
+  background: #8d2f2f;
+  color: white;
+  border-color: #8d2f2f;
+}
+
+.confirm {
+  background: #e8f6ee;
+  border-radius: 10px;
+  padding: 10px 12px;
+}

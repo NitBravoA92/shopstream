@@ -65,6 +65,17 @@ curl -u reader:reader-secret http://localhost:8084/api/v1/notifications/{orderId
 
 `GET /actuator/health` is public on every service. `unitPriceMinor` above 5000 cancels the order and returns the reserved units. `RARE` with quantity 2 is rejected and stock stays at 1.
 
+## Order desk
+
+The React app in `frontend` proxies order calls to port 8081 and notification reads to port 8084. Start compose and all four services, then:
+
+```powershell
+cd frontend
+npm run dev
+```
+
+Open `http://localhost:5174`. The desk signs in as `buyer` for orders and reads the confirmation line as `reader`. A MUG priced at 10.00 should reach `CONFIRMED`. A unit price above 50.00, or two `RARE` items, should reach `CANCELLED`.
+
 ## Tests
 
 ```
