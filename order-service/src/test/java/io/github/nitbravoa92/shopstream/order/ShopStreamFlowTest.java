@@ -136,6 +136,7 @@ class ShopStreamFlowTest {
         assertThat(response.getStatusCode()).isEqualTo(HttpStatus.ACCEPTED);
         assertThat(response.getBody()).isNotNull();
         assertThat(response.getBody().status()).isEqualTo(OrderStatus.PENDING.name());
+        assertThat(response.getBody().statusLabel()).isEqualTo("Pending");
         return response.getBody().orderId();
     }
 
